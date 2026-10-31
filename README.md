@@ -1,3 +1,6 @@
+## Rust rewritten version is here
+https://github.com/elrondforwin/pack-rs
+
 # Pack
 ### Simple and clean TUI package manager for *Arch Linux*.  
 Supports **yay** and **paru**.
